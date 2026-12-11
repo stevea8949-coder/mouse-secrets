@@ -103,7 +103,19 @@
   .kicker { font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .14em; font-size: .8rem; color: var(--pink-deep); margin: 0 0 .4rem; }
   .lead { font-size: 1.12rem; }
 
-  /* Latest merch video */
+  /* Live Shopping (live stream player) */
+  .live-now { background: #fff; padding-top: 2.6rem; }
+  .live-badge { display: inline-flex; align-items: center; gap: .5rem; font-family: var(--display); font-weight: 800; letter-spacing: .14em;
+    font-size: .85rem; color: #fff; background: #D6001C; border-radius: 999px; padding: .3rem .95rem .3rem .75rem; margin: 0 0 .7rem; }
+  .live-badge .dot { width: 11px; height: 11px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 0 rgba(255,255,255,.9); animation: livepulse 1.5s infinite; }
+  @keyframes livepulse { 70% { box-shadow: 0 0 0 9px rgba(255,255,255,0); } 100% { box-shadow: 0 0 0 0 rgba(255,255,255,0); } }
+  .live-now .video-frame { box-shadow: 0 14px 40px rgba(7,37,64,.22), 0 0 0 4px #D6001C; }
+  .live-links { text-align: center; margin-top: 1.4rem; font-weight: 700; }
+  .live-links a { color: var(--pink-deep); text-decoration: underline; text-underline-offset: 3px; }
+  .live-links a:hover { color: var(--navy); }
+  #live, #latest { scroll-margin-top: 84px; }
+
+  /* Latest haul */
   .latest { background: var(--tint-pink); padding-top: 2.6rem; }
   .video-frame { position: relative; width: min(900px, 100%); margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 20px; overflow: hidden;
     background: #000; border: 4px solid #fff; box-shadow: 0 14px 40px rgba(7,37,64,.22), 0 0 0 4px var(--pink); }
@@ -278,6 +290,7 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">
       <ul>
+        <li><a href="#live">Live</a></li>
         <li><a href="#who">Who We Are</a></li>
         <li><a href="#what">What We Do</a></li>
         <li><a href="#featured">Featured</a></li>
@@ -324,7 +337,7 @@
       <p class="tagline">Live shopping in and around Disney World: we walk the shops, show you the newest merchandise, and you comment to claim what you love.</p>
 
       <div class="hero-ctas">
-        <a class="btn btn-live" href="https://www.youtube.com/@MouseSecrets" target="_blank" rel="noopener"><span class="live-dot" aria-hidden="true"></span>Watch Live</a>
+        <a class="btn btn-live" href="#live"><span class="live-dot" aria-hidden="true"></span>Watch Live</a>
         <div class="form-ctas">
 
         <!-- SWAP: paste your New Buyer Intake Google Form link here -->
@@ -395,12 +408,33 @@
 </section>
 
 
-<!-- ===================== Latest Merch Video ===================== -->
+<!-- ===================== Live Shopping (live stream) ===================== -->
+<section class="live-now" id="live" aria-labelledby="live-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="live-badge"><span class="dot" aria-hidden="true"></span>LIVE</p>
+      <h2 id="live-title">Live Shopping</h2>
+      <p class="lead">When we're live on YouTube, the stream plays right here. Not live right now? Check out our latest haul below, and subscribe so you never miss a show.</p>
+    </div>
+    <div class="video-frame">
+      <!-- LIVE PLAYER: this embed automatically shows the current live stream of the Mouse Secrets channel
+           (channel ID UCOduMtardlh9udT8Lr32TOQ). Nothing needs to be swapped or updated when you go live.
+           It uses youtube.com (not youtube-nocookie.com) because live_stream embeds work most reliably there.
+           When the channel is not live, YouTube shows its own "not live" / "unavailable" message in this box. -->
+      <iframe src="https://www.youtube.com/embed/live_stream?channel=UCOduMtardlh9udT8Lr32TOQ" title="Mouse Secrets live shopping stream on YouTube"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p class="live-links"><a href="https://www.youtube.com/@MouseSecrets/live" target="_blank" rel="noopener">Open on YouTube &rarr;</a></p>
+  </div>
+</section>
+
+
+<!-- ===================== Latest Haul ===================== -->
 <section class="latest" id="latest" aria-labelledby="latest-title">
   <div class="wrap">
     <div class="section-head">
-      <p class="kicker">Watch now</p>
-      <h2 id="latest-title">Latest Merch Video</h2>
+      <p class="kicker">Missed the live?</p>
+      <h2 id="latest-title">Latest Haul</h2>
       <p class="lead">See what a Mouse Secrets live shopping trip looks like. Here's our newest shopping stream.</p>
     </div>
     <div class="video-frame">
