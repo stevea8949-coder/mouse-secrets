@@ -5,151 +5,156 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mouse Secrets | Live Shopping In and Around Disney World</title>
 <meta name="description" content="Mouse Secrets is a live-shopping and Disney-family YouTube channel with about 46,000 subscribers. Watch our live shopping streams from in and around Disney World, become a new buyer, or send a merchandise wishlist request.">
-<meta name="theme-color" content="#0b1d3a">
-<!-- Favicon: the original four-pointed Mouse Secrets sparkle (no Disney marks) -->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1d3a'/%3E%3Cpath d='M32 6 L38 26 L58 32 L38 38 L32 58 L26 38 L6 32 L26 26 Z' fill='%23ffd166'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#072540">
+<!-- Favicon: the modernized Mouse Secrets palm-tree mark (inline, so there is no extra file to load) -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 512 512%22 role=%22img%22 aria-label=%22Mouse Secrets icon%22%3E%3Ctitle%3EMouse Secrets%3C/title%3E%3Crect width=%22512%22 height=%22512%22 rx=%22112%22 fill=%22%23072540%22/%3E%3Cg transform=%22translate%2866 66%29 scale%281.9%29%22%3E%3Cpath d=%22M107.7,12.3 A88,88 0 0 1 107.7,187.7%22 fill=%22none%22 stroke=%22%2300ABFF%22 stroke-width=%2212%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M92.3,12.3 A88,88 0 0 0 92.3,187.7%22 fill=%22none%22 stroke=%22%23FF00AB%22 stroke-width=%2212%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M100,90 Q131.7,58.5 133.8,32.4 Q103.4,43.4 100,90Z%22 fill=%22%2300ABFF%22/%3E%3Cpath d=%22M100.0,90 Q68.3,58.5 66.2,32.4 Q96.6,43.4 100.0,90Z%22 fill=%22%23FF00AB%22/%3E%3Cpath d=%22M100,90 Q142.1,77.9 167.6,75.9 Q128.2,46.8 100,90Z%22 fill=%22%2300ABFF%22/%3E%3Cpath d=%22M100.0,90 Q57.9,77.9 32.4,75.9 Q71.8,46.8 100.0,90Z%22 fill=%22%23FF00AB%22/%3E%3Cpath d=%22M100,90 Q128.7,102.6 162.1,131.5 Q135.9,73.5 100,90Z%22 fill=%22%2300ABFF%22/%3E%3Cpath d=%22M100.0,90 Q71.3,102.6 37.9,131.5 Q64.1,73.5 100.0,90Z%22 fill=%22%23FF00AB%22/%3E%3Cpath d=%22M100,93.0 H92.0 L91.1,109.0 H100Z%22 fill=%22%23FF00AB%22/%3E%3Cpath d=%22M100,93.0 H108.0 L108.9,109.0 H100Z%22 fill=%22%2300ABFF%22/%3E%3Cpath d=%22M100,113.0 H91.0 L90.1,129.0 H100Z%22 fill=%22%23FF00AB%22/%3E%3Cpath d=%22M100,113.0 H109.0 L109.9,129.0 H100Z%22 fill=%22%2300ABFF%22/%3E%3Cpath d=%22M100,133.0 H90.0 L89.1,149.0 H100Z%22 fill=%22%23FF00AB%22/%3E%3Cpath d=%22M100,133.0 H110.0 L110.9,149.0 H100Z%22 fill=%22%2300ABFF%22/%3E%3Cpath d=%22M100,153.0 H89.0 L88.1,169.0 H100Z%22 fill=%22%23FF00AB%22/%3E%3Cpath d=%22M100,153.0 H111.0 L111.9,169.0 H100Z%22 fill=%22%2300ABFF%22/%3E%3Cpath d=%22M100,173.0 H88.0 L87.1,189.0 H100Z%22 fill=%22%23FF00AB%22/%3E%3Cpath d=%22M100,173.0 H112.0 L112.9,189.0 H100Z%22 fill=%22%2300ABFF%22/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
+  /* ===== BRAND COLORS (from the Mouse Secrets channel logo) - change colors here ===== */
   :root {
-    --night: #0b1d3a;
-    --night-2: #2a4d8f;
-    --red: #e63946;
-    --btn-red: #c1121f;
-    --deep-red: #7a0019;
-    --coral: #ff6b6b;
-    --gold: #ffd166;
-    --sky: #6bd6ff;
-    --teal: #2a9d8f;
-    --orange: #f4a261;
-    --purple: #9b5de5;
-    --pink: #f72585;
-    --cream: #fff8ee;
-    --ink: #1d3557;
-    --display: "Fredoka", "Trebuchet MS", "Baloo 2", sans-serif;
-    --body: "Nunito", "Trebuchet MS", system-ui, sans-serif;
+    --pink: #FF00AB;        /* brand hot pink (logo, left half)  */
+    --pink-deep: #B0007A;   /* darker pink for small text on light backgrounds */
+    --blue: #00ABFF;        /* brand sky blue (logo, right half) */
+    --blue-deep: #006BB3;   /* darker blue for small text on light backgrounds */
+    --cyan: #04EDFB;        /* neon cyan accent (logo glow)      */
+    --navy: #072540;        /* logo background navy              */
+    --navy-2: #0B2E4D;
+    --navy-3: #12395D;
+    --night: #031428;       /* deepest navy: footer and text on bright buttons */
+    --light: #F4FAFF;       /* light section background          */
+    --tint-pink: #FFE3F5;
+    --tint-blue: #DDF2FF;
+    --ink: #072540;         /* main text on light backgrounds    */
+    --display: "Outfit", "Trebuchet MS", system-ui, sans-serif;
+    --body: "DM Sans", system-ui, "Segoe UI", sans-serif;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
-  body { margin: 0; font-family: var(--body); color: var(--ink); background: var(--cream); line-height: 1.6; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font-family: var(--body); color: var(--ink); background: #fff; line-height: 1.6; -webkit-text-size-adjust: 100%; }
   img, svg { max-width: 100%; }
   a { color: inherit; }
-  h1, h2, h3 { font-family: var(--display); line-height: 1.15; margin: 0 0 .5em; }
-  h2 { font-size: clamp(1.9rem, 6vw, 2.8rem); color: var(--deep-red); }
+  h1, h2, h3 { font-family: var(--display); line-height: 1.12; margin: 0 0 .5em; letter-spacing: -.01em; }
+  h2 { font-size: clamp(1.9rem, 6vw, 2.8rem); font-weight: 800; color: var(--navy); }
   p { margin: 0 0 1em; }
   .wrap { width: min(1120px, 100% - 2rem); margin-inline: auto; }
-  .skip { position: absolute; left: -999px; top: 0; background: #fff; color: var(--night); padding: .6rem 1rem; z-index: 100; border-radius: 0 0 10px 0; }
+  .skip { position: absolute; left: -999px; top: 0; background: #fff; color: var(--navy); padding: .6rem 1rem; z-index: 100; border-radius: 0 0 10px 0; }
   .skip:focus { left: 0; }
-  :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  :focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
 
   /* ---------- Header ---------- */
-  .site-header { position: sticky; top: 0; z-index: 50; background: rgba(11, 29, 58, .96); border-bottom: 4px solid transparent;
-    border-image: repeating-linear-gradient(90deg, #fff 0 14px, var(--red) 14px 28px) 1; }
-  .header-row { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 1rem; }
-  .brand { display: flex; align-items: center; gap: .5rem; text-decoration: none; font-family: var(--display); font-weight: 700; font-size: 1.35rem;
-    background: linear-gradient(90deg, var(--coral), var(--gold) 50%, var(--sky)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .brand svg { width: 22px; height: 22px; flex: none; }
-  .brand { white-space: nowrap; }
-  .nav a { white-space: nowrap; }
-  .nav-toggle { display: inline-flex; align-items: center; gap: .4rem; background: transparent; color: #fff; border: 2px solid rgba(255,255,255,.5);
+  .site-header { position: sticky; top: 0; z-index: 50; background: rgba(7, 37, 64, .97); border-bottom: 3px solid transparent;
+    border-image: linear-gradient(90deg, var(--pink) 50%, var(--blue) 50%) 1; }
+  .header-row { display: flex; align-items: center; justify-content: space-between; min-height: 68px; gap: 1rem; }
+  .brand { display: flex; align-items: center; text-decoration: none; }
+  .brand svg { height: 40px; width: auto; display: block; }
+  .nav-toggle { display: inline-flex; align-items: center; gap: .4rem; background: transparent; color: #fff; border: 2px solid rgba(255,255,255,.55);
     border-radius: 10px; padding: .45rem .7rem; font: 700 1rem var(--body); cursor: pointer; }
   .nav-toggle .bars { display: inline-block; width: 20px; height: 14px; background:
     linear-gradient(#fff,#fff) 0 0/100% 3px no-repeat, linear-gradient(#fff,#fff) 0 50%/100% 3px no-repeat, linear-gradient(#fff,#fff) 0 100%/100% 3px no-repeat; }
   .nav { display: none; }
-  .nav.open { display: block; position: absolute; left: 0; right: 0; top: 100%; background: var(--night); padding: .5rem 1rem 1.2rem; box-shadow: 0 12px 24px rgba(0,0,0,.35); }
+  .nav.open { display: block; position: absolute; left: 0; right: 0; top: 100%; background: var(--navy); padding: .5rem 1rem 1.2rem; box-shadow: 0 12px 24px rgba(0,0,0,.35); }
   .nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .2rem; }
-  .nav a { display: block; color: #fff; text-decoration: none; font-weight: 700; padding: .7rem .4rem; border-radius: 8px; }
-  .nav a:hover { color: var(--gold); }
-  .nav .nav-cta { background: var(--gold); color: var(--deep-red); text-align: center; margin-top: .4rem; }
+  .nav a { display: block; color: #fff; text-decoration: none; font-weight: 700; padding: .7rem .4rem; border-radius: 8px; white-space: nowrap; }
+  .nav a:hover { color: var(--cyan); }
+  .nav .nav-cta { background: var(--cyan); color: var(--night); text-align: center; margin-top: .4rem; }
+  .nav .nav-cta:hover { color: var(--night); background: #fff; }
 
   /* ---------- Buttons ---------- */
-  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 54px; padding: .8rem 1.5rem; border-radius: 999px;
-    font: 800 1.08rem var(--body); text-decoration: none; border: 3px solid transparent; text-align: center;
-    transition: transform .15s ease, box-shadow .15s ease; box-shadow: 0 6px 0 rgba(0,0,0,.22); }
-  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 0 rgba(0,0,0,.22); }
-  .btn:active { transform: translateY(2px); box-shadow: 0 3px 0 rgba(0,0,0,.22); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 54px; padding: .8rem 1.5rem; border-radius: 14px;
+    font: 800 1.08rem var(--display); letter-spacing: .01em; text-decoration: none; border: 3px solid transparent; text-align: center;
+    transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:active { transform: translateY(1px); }
   .btn svg { width: 22px; height: 22px; flex: none; }
-  .btn-live { background: var(--btn-red); color: #fff; border-color: #fff; }
-  .btn-form { background: var(--gold); color: var(--deep-red); }
-  .btn-wish { background: #fff; color: var(--deep-red); border-color: var(--gold); }
-  .btn-navy { background: var(--night); color: #fff; }
-  .btn-teal { background: var(--teal); color: #fff; }
-  .live-dot { width: 12px; height: 12px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 0 rgba(255,255,255,.8); animation: pulse 1.6s infinite; }
-  @keyframes pulse { 70% { box-shadow: 0 0 0 10px rgba(255,255,255,0); } 100% { box-shadow: 0 0 0 0 rgba(255,255,255,0); } }
+  .btn-live { background: var(--pink); color: var(--night); box-shadow: 0 8px 24px rgba(255,0,171,.35); }
+  .btn-live:hover { box-shadow: 0 12px 30px rgba(255,0,171,.55); }
+  .btn-form { background: var(--blue); color: var(--night); box-shadow: 0 8px 24px rgba(0,171,255,.3); }
+  .btn-form:hover { box-shadow: 0 12px 30px rgba(0,171,255,.5); }
+  .btn-wish { background: transparent; color: #fff; border-color: var(--cyan); }
+  .btn-wish:hover { background: rgba(4,237,251,.14); }
+  .live-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--night); box-shadow: 0 0 0 0 rgba(3,20,40,.7); animation: pulse 1.6s infinite; }
+  @keyframes pulse { 70% { box-shadow: 0 0 0 10px rgba(3,20,40,0); } 100% { box-shadow: 0 0 0 0 rgba(3,20,40,0); } }
 
   /* ---------- Hero ---------- */
-  .hero { position: relative; overflow: hidden; color: #fff; text-align: center;
-    background: radial-gradient(ellipse at 50% 0%, #2a4d8f 0%, #16305e 45%, var(--night) 100%); }
-  .hero .stars { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-  .hero-inner { position: relative; padding: 2.4rem 0 3rem; display: grid; gap: 1.6rem; justify-items: center; }
-  .eyebrow { display: inline-block; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: .82rem; color: var(--gold);
-    border: 2px solid rgba(255,209,102,.6); border-radius: 999px; padding: .25rem .9rem; margin: 0 0 1rem; }
-  .wordmark { width: min(560px, 92%); height: auto; display: block; margin: 0 auto; filter: drop-shadow(0 6px 0 rgba(0,0,0,.25)); }
-  .tagline { font-family: var(--display); font-weight: 500; font-size: clamp(1.25rem, 4.6vw, 1.9rem); margin: 1.2rem 0 0; color: #fff; }
+  .hero { position: relative; overflow: hidden; color: #fff; text-align: center; background: var(--navy);
+    background-image:
+      radial-gradient(520px 380px at 8% 18%, rgba(255,0,171,.30), transparent 70%),
+      radial-gradient(560px 420px at 94% 78%, rgba(0,171,255,.30), transparent 70%),
+      radial-gradient(rgba(255,255,255,.10) 1.2px, transparent 1.4px);
+    background-size: auto, auto, 26px 26px; }
+  .hero-inner { position: relative; padding: 2.6rem 0 3rem; display: grid; gap: 1.8rem; justify-items: center; }
+  .eyebrow { display: inline-block; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: .8rem; color: var(--cyan);
+    border: 2px solid rgba(4,237,251,.55); border-radius: 999px; padding: .25rem .9rem; margin: 0 0 .6rem; }
+  .logo-stack { width: min(430px, 82%); height: auto; display: block; margin: 0 auto; }
+  .tagline { font-family: var(--display); font-weight: 500; font-size: clamp(1.25rem, 4.6vw, 1.85rem); margin: 1.3rem 0 0; color: #fff; }
   .hero-ctas { display: flex; flex-direction: column; align-items: stretch; gap: .9rem; width: min(420px, 100%); margin-top: 1.6rem; }
   .form-ctas { display: flex; flex-direction: column; gap: .9rem; }
   .hero-ctas .btn { width: 100%; }
   .gift-pile { width: min(420px, 100%); height: auto; }
 
   /* ---------- Sections ---------- */
-  section { padding: 3.2rem 0; position: relative; }
+  section { padding: 3.4rem 0; position: relative; }
   .section-head { text-align: center; max-width: 720px; margin: 0 auto 2rem; }
-  .kicker { font-weight: 800; text-transform: uppercase; letter-spacing: .1em; font-size: .8rem; color: #b23a48; margin: 0 0 .4rem; }
+  .kicker { font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .14em; font-size: .8rem; color: var(--pink-deep); margin: 0 0 .4rem; }
   .lead { font-size: 1.12rem; }
 
   /* Who / About */
-  .who { background: var(--cream); }
+  .who { background: var(--light); }
   .who-grid { display: grid; gap: 2rem; align-items: center; }
   .facts { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: .7rem; }
-  .facts li { display: flex; gap: .7rem; align-items: flex-start; background: #fff; border-radius: 14px; padding: .8rem 1rem; box-shadow: 0 3px 0 #f1e2cf; }
-  .facts svg { width: 26px; height: 26px; flex: none; margin-top: 2px; }
-  .badge-art { display: block; margin: 0 auto; width: min(320px, 80%); }
+  .facts li { display: flex; gap: .7rem; align-items: flex-start; background: #fff; border-radius: 14px; padding: .8rem 1rem; border-left: 6px solid var(--pink); box-shadow: 0 2px 10px rgba(7,37,64,.07); }
+  .facts li:nth-child(even) { border-left-color: var(--blue); }
+  .facts svg { width: 24px; height: 24px; flex: none; margin-top: 2px; }
+  .badge-art { display: block; margin: 0 auto; width: min(300px, 76%); filter: drop-shadow(0 18px 30px rgba(7,37,64,.28)); }
 
   /* What we do */
   .what { background: #fff; }
   .cards { display: grid; gap: 1.2rem; }
-  .card { background: var(--cream); border-radius: 22px; padding: 1.6rem 1.4rem; text-align: center; border-top: 8px solid var(--red); box-shadow: 0 6px 0 #f1e2cf; }
-  .card.teal { border-top-color: var(--teal); }
-  .card.purple { border-top-color: var(--purple); }
-  .card .icon { width: 110px; height: 110px; margin: 0 auto .6rem; display: block; }
-  .card h3 { font-size: 1.45rem; color: var(--ink); }
+  .card { background: var(--light); border-radius: 22px; padding: 1.6rem 1.4rem; text-align: center; border: 2px solid var(--tint-blue); position: relative; overflow: hidden; }
+  .card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px; background: var(--pink); }
+  .card.b::before { background: var(--blue); }
+  .card.s::before { background: linear-gradient(90deg, var(--pink) 50%, var(--blue) 50%); }
+  .card .icon { width: 110px; height: 110px; margin: .4rem auto .6rem; display: block; }
+  .card h3 { font-size: 1.45rem; font-weight: 700; color: var(--navy); }
 
   /* Featured */
-  .featured { background: linear-gradient(180deg, #fff4e0, #ffe7cf); }
+  .featured { background: linear-gradient(180deg, var(--tint-pink), var(--tint-blue)); }
   .feature-grid { display: grid; gap: 1.2rem; }
-  .feature { display: flex; flex-direction: column; background: #fff; border-radius: 22px; overflow: hidden; text-decoration: none; box-shadow: 0 6px 0 rgba(122,0,25,.12); transition: transform .15s ease; }
-  .feature:hover { transform: translateY(-3px); }
+  .feature { display: flex; flex-direction: column; background: #fff; border-radius: 22px; overflow: hidden; text-decoration: none; box-shadow: 0 8px 24px rgba(7,37,64,.12); transition: transform .15s ease, box-shadow .15s ease; }
+  .feature:hover { transform: translateY(-4px); box-shadow: 0 14px 32px rgba(7,37,64,.2); }
   .feature .thumb { height: 190px; display: grid; place-items: center; position: relative; overflow: hidden; }
   .feature .thumb svg { height: 100%; width: 100%; }
   .feature .body { padding: 1.2rem 1.3rem 1.5rem; }
-  .feature h3 { font-size: 1.4rem; margin-bottom: .3rem; }
-  .feature .go { font-weight: 800; color: #b23a48; }
-  .thumb-yt { background: radial-gradient(circle at 50% 40%, #2a4d8f, var(--night)); }
-  .thumb-game { background: linear-gradient(#0b1d3a, #2a4d8f); }
-  .thumb-shop { background: linear-gradient(135deg, #ffd166, #f4a261); }
+  .feature h3 { font-size: 1.4rem; font-weight: 700; margin-bottom: .3rem; color: var(--navy); }
+  .feature .go { font-weight: 700; color: var(--pink-deep); }
+  .thumb-yt { background: radial-gradient(circle at 50% 40%, var(--navy-3), var(--navy)); }
+  .thumb-game { background: linear-gradient(var(--navy), var(--navy-3)); }
+  .thumb-shop { background: linear-gradient(135deg, var(--pink), var(--blue)); }
 
   /* Get involved */
-  .involved { background: var(--night); color: #fff; text-align: center; overflow: hidden; }
-  .involved h2 { color: var(--gold); }
+  .involved { background: var(--navy); color: #fff; text-align: center; overflow: hidden;
+    background-image: radial-gradient(480px 360px at 0% 0%, rgba(255,0,171,.28), transparent 70%), radial-gradient(520px 380px at 100% 100%, rgba(0,171,255,.28), transparent 70%); }
+  .involved h2 { color: #fff; }
+  .involved .kicker { color: var(--cyan); }
   .involved-grid { display: grid; gap: 1.2rem; position: relative; }
-  .involved-card { background: rgba(255,255,255,.07); border: 2px solid rgba(255,255,255,.18); border-radius: 22px; padding: 1.6rem 1.3rem; display: flex; flex-direction: column; align-items: center; gap: .4rem; }
+  .involved-card { background: rgba(255,255,255,.07); border: 2px solid rgba(255,255,255,.2); border-radius: 22px; padding: 1.6rem 1.3rem; display: flex; flex-direction: column; align-items: center; gap: .4rem; }
   .involved-card .icon { width: 96px; height: 96px; }
-  .involved-card h3 { font-size: 1.4rem; color: #fff; }
-  .involved-card p { color: #e6ecf7; }
+  .involved-card h3 { font-size: 1.4rem; font-weight: 700; color: #fff; }
+  .involved-card p { color: #E3EEF9; }
   .involved-card .btn { margin-top: auto; width: min(360px, 100%); }
 
   /* Footer */
-  .site-footer { background: #07142a; color: #dbe4f3; text-align: center; padding: 2.4rem 0 2rem; border-top: 6px solid transparent;
-    border-image: repeating-linear-gradient(90deg, #fff 0 14px, var(--red) 14px 28px) 1; }
-  .foot-brand { font-family: var(--display); font-weight: 700; font-size: 1.8rem; background: linear-gradient(90deg, var(--coral), var(--gold) 50%, var(--sky));
-    -webkit-background-clip: text; background-clip: text; color: transparent; display: inline-block; }
-  .socials { list-style: none; padding: 0; margin: 1.2rem 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; }
+  .site-footer { background: var(--night); color: #DCE8F5; text-align: center; padding: 2.4rem 0 2rem; border-top: 4px solid transparent;
+    border-image: linear-gradient(90deg, var(--pink) 50%, var(--blue) 50%) 1; }
+  .foot-logo { height: 54px; width: auto; display: inline-block; }
+  .socials { list-style: none; padding: 0; margin: 1.4rem 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; }
   .socials a { display: inline-flex; align-items: center; gap: .45rem; text-decoration: none; color: #fff; background: rgba(255,255,255,.08);
-    border: 1px solid rgba(255,255,255,.2); padding: .5rem .9rem; border-radius: 999px; font-weight: 700; }
-  .socials a:hover { background: rgba(255,209,102,.2); }
+    border: 1px solid rgba(255,255,255,.25); padding: .5rem .9rem; border-radius: 999px; font-weight: 700; }
+  .socials a:hover { background: rgba(4,237,251,.18); border-color: var(--cyan); }
   .socials svg { width: 20px; height: 20px; }
-  .fine { color: #aebdd6; }
+  .fine { font-size: .9rem; color: #B4C6DC; margin: .3rem 0; }
 
   /* ---------- Tablet & desktop ---------- */
   @media (min-width: 760px) {
@@ -167,9 +172,9 @@
     .nav ul { flex-direction: row; align-items: center; gap: .4rem; }
     .nav a { padding: .5rem .8rem; }
     .nav .nav-cta { margin-top: 0; }
-    .hero-inner { grid-template-columns: 1.15fr .85fr; text-align: left; justify-items: start; padding: 3.6rem 0 4rem; gap: 2rem; }
+    .hero-inner { grid-template-columns: 1.15fr .85fr; text-align: left; justify-items: start; padding: 2.6rem 0 3rem; gap: 2rem; }
     .hero-ctas { align-items: flex-start; }
-    .wordmark { margin: 0; }
+    .logo-stack { margin: 0 0 0 -2rem; width: 380px; }
     .gift-pile { width: 100%; justify-self: center; }
     .who-grid { grid-template-columns: 1.3fr .7fr; }
   }
@@ -184,26 +189,40 @@
 <!-- ===================== Reusable original graphics (inline SVG symbols) ===================== -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
-    <!-- Four-pointed Mouse Secrets sparkle -->
+    <!-- Four-pointed sparkle -->
     <path id="spark" d="M0,-10 L2.1,-2.1 L10,0 L2.1,2.1 L0,10 L-2.1,2.1 L-10,0 L-2.1,-2.1 Z"/>
-    <!-- Gift box with a white name tag (set --c for the box color, --t for the tag text via <text>) -->
+    <!-- Modernized Mouse Secrets mark: palm tree in a split pink/blue ring (200x200) -->
+    <g id="ms-mark">
+<path d="M107.7,12.3 A88,88 0 0 1 107.7,187.7" fill="none" stroke="#00ABFF" stroke-width="12" stroke-linecap="round"/>
+<path d="M92.3,12.3 A88,88 0 0 0 92.3,187.7" fill="none" stroke="#FF00AB" stroke-width="12" stroke-linecap="round"/>
+<path d="M100,90 Q131.7,58.5 133.8,32.4 Q103.4,43.4 100,90Z" fill="#00ABFF"/>
+<path d="M100.0,90 Q68.3,58.5 66.2,32.4 Q96.6,43.4 100.0,90Z" fill="#FF00AB"/>
+<path d="M100,90 Q142.1,77.9 167.6,75.9 Q128.2,46.8 100,90Z" fill="#00ABFF"/>
+<path d="M100.0,90 Q57.9,77.9 32.4,75.9 Q71.8,46.8 100.0,90Z" fill="#FF00AB"/>
+<path d="M100,90 Q128.7,102.6 162.1,131.5 Q135.9,73.5 100,90Z" fill="#00ABFF"/>
+<path d="M100.0,90 Q71.3,102.6 37.9,131.5 Q64.1,73.5 100.0,90Z" fill="#FF00AB"/>
+<path d="M100,93.0 H92.0 L91.1,109.0 H100Z" fill="#FF00AB"/>
+<path d="M100,93.0 H108.0 L108.9,109.0 H100Z" fill="#00ABFF"/>
+<path d="M100,113.0 H91.0 L90.1,129.0 H100Z" fill="#FF00AB"/>
+<path d="M100,113.0 H109.0 L109.9,129.0 H100Z" fill="#00ABFF"/>
+<path d="M100,133.0 H90.0 L89.1,149.0 H100Z" fill="#FF00AB"/>
+<path d="M100,133.0 H110.0 L110.9,149.0 H100Z" fill="#00ABFF"/>
+<path d="M100,153.0 H89.0 L88.1,169.0 H100Z" fill="#FF00AB"/>
+<path d="M100,153.0 H111.0 L111.9,169.0 H100Z" fill="#00ABFF"/>
+<path d="M100,173.0 H88.0 L87.1,189.0 H100Z" fill="#FF00AB"/>
+<path d="M100,173.0 H112.0 L112.9,189.0 H100Z" fill="#00ABFF"/>
+    </g>
+    <!-- Gift box (set --c for the box color) -->
     <g id="gift">
-      <rect x="-30" y="-28" width="60" height="60" rx="5" fill="var(--c, #e63946)"/>
-      <rect x="-4" y="-28" width="8" height="60" fill="#fff" fill-opacity=".38"/>
+      <rect x="-30" y="-28" width="60" height="60" rx="8" fill="var(--c, #FF00AB)"/>
+      <rect x="-4" y="-28" width="8" height="60" fill="#fff" fill-opacity=".4"/>
       <ellipse cx="-8" cy="-33" rx="9" ry="5.5" transform="rotate(-28 -8 -33)" fill="#fff"/>
       <ellipse cx="8" cy="-33" rx="9" ry="5.5" transform="rotate(28 8 -33)" fill="#fff"/>
-      <circle cx="0" cy="-31" r="3.5" fill="#ffd166"/>
+      <circle cx="0" cy="-31" r="3.5" fill="#04EDFB"/>
     </g>
-    <g id="tag-label">
-      <rect x="-26" y="6" width="52" height="18" rx="5" fill="#fff"/>
-    </g>
-    <g id="tag-ms">
-      <circle cx="0" cy="14" r="13" fill="#ffd166" stroke="#fff" stroke-width="2"/>
-    </g>
-    <g id="tag-star">
-      <circle cx="0" cy="14" r="13" fill="#fff"/>
-      <use href="#spark" transform="translate(0 14) scale(1.15)" fill="#ffb703"/>
-    </g>
+    <g id="tag-label"><rect x="-26" y="6" width="52" height="18" rx="5" fill="#fff"/></g>
+    <g id="tag-ms"><circle cx="0" cy="14" r="13" fill="#04EDFB" stroke="#fff" stroke-width="2"/></g>
+    <g id="tag-star"><circle cx="0" cy="14" r="13" fill="#fff"/><use href="#spark" transform="translate(0 14) scale(1.15)" fill="#FF00AB"/></g>
   </defs>
 </svg>
 
@@ -211,8 +230,7 @@
 <header class="site-header">
   <div class="wrap header-row">
     <a class="brand" href="#top" aria-label="Mouse Secrets, back to top">
-      <svg viewBox="-12 -12 24 24" aria-hidden="true"><use href="#spark" fill="#ffd166"/></svg>
-      Mouse Secrets
+      <svg viewBox="0 0 1148 200" role="img" aria-label="Mouse Secrets"><title>Mouse Secrets</title><use href="#ms-mark" transform="translate(0 0) scale(1)"/><g transform="translate(215 125) scale(1.1000)"><path d="M6.3 0V-70.9H19.2L46.4 -29.8H40.3L67.4 -70.9H80.3V0H62.6V-41.2L65.4 -40.5L49.1 -16H37.5L21.3 -40.5L24.1 -41.2V0Z M130.4 1.3Q122.2 1.3 115.3 -1.5Q108.4 -4.3 103.2 -9.3Q98.1 -14.3 95.2 -21Q92.3 -27.8 92.3 -35.6Q92.3 -43.4 95.2 -50.1Q98 -56.7 103.1 -61.7Q108.2 -66.7 115.1 -69.5Q122 -72.2 130.2 -72.2Q138.4 -72.2 145.2 -69.5Q152.2 -66.7 157.3 -61.7Q162.4 -56.7 165.2 -50Q168.1 -43.3 168.1 -35.5Q168.1 -27.7 165.2 -21Q162.4 -14.2 157.3 -9.2Q152.2 -4.2 145.3 -1.5Q138.5 1.3 130.4 1.3ZM130.2 -14.7Q136.2 -14.7 140.6 -17.2Q145 -19.9 147.4 -24.6Q149.8 -29.3 149.8 -35.6Q149.8 -40.2 148.4 -44Q147.1 -47.8 144.5 -50.6Q141.9 -53.3 138.2 -54.8Q134.7 -56.2 130.2 -56.2Q124.2 -56.2 119.8 -53.7Q115.4 -51.2 113 -46.5Q110.6 -41.8 110.6 -35.6Q110.6 -30.8 112 -26.9Q113.3 -23.1 115.9 -20.3Q118.5 -17.6 122.1 -16.1Q125.7 -14.7 130.2 -14.7Z M209.3 1.2Q200.3 1.2 193.4 -2.6Q186.6 -6.4 182.8 -13.1Q179 -19.8 179 -28.3V-70.9H196.8V-27Q196.8 -23.2 198.5 -20.4Q200.1 -17.7 203 -16.2Q205.8 -14.8 209.3 -14.8Q212.9 -14.8 215.6 -16.2Q218.3 -17.7 219.9 -20.4Q221.5 -23.1 221.5 -26.9V-70.9H239.5V-28.2Q239.5 -19.7 235.7 -13Q231.9 -6.4 225.1 -2.6Q218.4 1.2 209.3 1.2Z M276.1 1.2Q267.2 1.2 260.6 -1.6Q254.1 -4.3 248.7 -10.1L260 -21.5Q263.7 -17.6 267.9 -15.6Q272.1 -13.5 277.4 -13.5Q281.9 -13.5 284.3 -15.1Q286.8 -16.6 286.8 -19.3Q286.8 -21.8 285 -23.5Q283.2 -25.1 280.2 -26.3Q277.2 -27.6 273.7 -28.7Q270.2 -29.9 266.6 -31.6Q263.1 -33.2 260.2 -35.6Q257.2 -38 255.4 -41.6Q253.6 -45.2 253.6 -50.5Q253.6 -57.2 256.9 -62.1Q260.1 -66.9 265.9 -69.5Q271.7 -72 279.4 -72Q287.1 -72 293.6 -69.5Q300.1 -66.9 304.3 -62.3L292.9 -51Q289.7 -54.2 286.4 -55.8Q283.1 -57.4 279.2 -57.4Q275.5 -57.4 273.4 -56.1Q271.3 -54.8 271.3 -52.4Q271.3 -50 273.1 -48.5Q274.9 -47 277.8 -45.8Q280.8 -44.7 284.3 -43.5Q287.9 -42.3 291.4 -40.7Q294.9 -39.1 297.9 -36.6Q300.8 -34.1 302.6 -30.3Q304.4 -26.5 304.4 -21.1Q304.4 -10.5 296.9 -4.7Q289.5 1.2 276.1 1.2Z M316.5 0V-70.9H334.4V0ZM330.7 0V-15.1H369.1V0ZM330.7 -28.8V-43.5H365.5V-28.8ZM330.7 -55.8V-70.9H368.5V-55.8Z" fill="#FF00AB"/><g transform="translate(384.9 0)"><path d="M28.5 1.2Q19.6 1.2 13 -1.6Q6.5 -4.3 1.1 -10.1L12.4 -21.5Q16.1 -17.6 20.3 -15.6Q24.5 -13.5 29.8 -13.5Q34.3 -13.5 36.7 -15.1Q39.2 -16.6 39.2 -19.3Q39.2 -21.8 37.4 -23.5Q35.6 -25.1 32.6 -26.3Q29.7 -27.6 26.1 -28.7Q22.6 -29.9 19 -31.6Q15.5 -33.2 12.6 -35.6Q9.6 -38 7.8 -41.6Q6 -45.2 6 -50.5Q6 -57.2 9.3 -62.1Q12.5 -66.9 18.3 -69.5Q24.1 -72 31.8 -72Q39.5 -72 46 -69.5Q52.5 -66.9 56.7 -62.3L45.3 -51Q42.1 -54.2 38.8 -55.8Q35.5 -57.4 31.6 -57.4Q27.9 -57.4 25.8 -56.1Q23.7 -54.8 23.7 -52.4Q23.7 -50 25.5 -48.5Q27.3 -47 30.2 -45.8Q33.2 -44.7 36.7 -43.5Q40.3 -42.3 43.8 -40.7Q47.3 -39.1 50.2 -36.6Q53.2 -34.1 55 -30.3Q56.8 -26.5 56.8 -21.1Q56.8 -10.5 49.3 -4.7Q41.9 1.2 28.5 1.2Z M68.9 0V-70.9H86.8V0ZM83.1 0V-15.1H121.5V0ZM83.1 -28.8V-43.5H117.9V-28.8ZM83.1 -55.8V-70.9H120.9V-55.8Z M169 1.2Q160.9 1.2 154 -1.6Q147.1 -4.4 141.9 -9.3Q136.8 -14.3 133.9 -21Q131.1 -27.7 131.1 -35.5Q131.1 -43.4 133.9 -50.1Q136.8 -56.7 141.9 -61.6Q147.1 -66.5 153.9 -69.3Q160.8 -72 168.8 -72Q177.2 -72 183.9 -69.4Q190.6 -66.8 195.7 -62.1L183.7 -50.1Q181.2 -52.9 177.4 -54.5Q173.8 -56.1 168.8 -56.1Q164.5 -56.1 160.9 -54.7Q157.4 -53.2 154.8 -50.5Q152.2 -47.8 150.7 -44Q149.3 -40.2 149.3 -35.5Q149.3 -30.8 150.7 -27Q152.2 -23.2 154.8 -20.4Q157.4 -17.7 160.9 -16.3Q164.5 -14.8 168.8 -14.8Q173.8 -14.8 177.6 -16.3Q181.4 -17.9 184.1 -20.8L196.1 -8.8Q190.9 -4.1 184.3 -1.5Q177.8 1.2 169 1.2Z M220.9 -28.7V-41.5H234.4Q238.8 -41.5 241.2 -43.6Q243.6 -45.8 243.6 -49.5Q243.6 -53.1 241.2 -55.4Q238.9 -57.6 234.5 -57.6H220.9V-70.9H237Q244.2 -70.9 249.6 -68.2Q255.1 -65.5 258.2 -60.8Q261.3 -56.1 261.3 -49.8Q261.3 -43.5 258.1 -38.8Q255 -34 249.4 -31.4Q243.8 -28.7 236.2 -28.7ZM206.8 0V-70.9H224.7V0ZM245.2 0 224.6 -30.4 240.7 -34.3 265.9 0Z M276.1 0V-70.9H294V0ZM290.2 0V-15.1H328.7V0ZM290.2 -28.8V-43.5H325.1V-28.8ZM290.2 -55.8V-70.9H328.1V-55.8Z M359 0V-70.4H376.9V0ZM337.3 -55.5V-70.9H398.6V-55.5Z M431.8 1.2Q422.9 1.2 416.4 -1.6Q409.9 -4.3 404.5 -10.1L415.8 -21.5Q419.5 -17.6 423.7 -15.6Q427.9 -13.5 433.1 -13.5Q437.7 -13.5 440.1 -15.1Q442.5 -16.6 442.5 -19.3Q442.5 -21.8 440.8 -23.5Q438.9 -25.1 436 -26.3Q433 -27.6 429.5 -28.7Q425.9 -29.9 422.4 -31.6Q418.9 -33.2 416 -35.6Q413 -38 411.2 -41.6Q409.4 -45.2 409.4 -50.5Q409.4 -57.2 412.7 -62.1Q415.9 -66.9 421.7 -69.5Q427.5 -72 435.2 -72Q442.9 -72 449.4 -69.5Q455.9 -66.9 460.1 -62.3L448.7 -51Q445.5 -54.2 442.2 -55.8Q438.9 -57.4 434.9 -57.4Q431.3 -57.4 429.2 -56.1Q427.1 -54.8 427.1 -52.4Q427.1 -50 428.9 -48.5Q430.7 -47 433.6 -45.8Q436.6 -44.7 440.1 -43.5Q443.7 -42.3 447.2 -40.7Q450.7 -39.1 453.6 -36.6Q456.6 -34.1 458.4 -30.3Q460.2 -26.5 460.2 -21.1Q460.2 -10.5 452.7 -4.7Q445.2 1.2 431.8 1.2Z" fill="#00ABFF"/></g></g></svg>
     </a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">
@@ -230,39 +248,11 @@
 <main id="main">
 <!-- ===================== Hero ===================== -->
 <section class="hero" id="top" aria-labelledby="hero-title">
-  <svg class="stars" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <g fill="#fff" opacity=".8">
-      <circle cx="80" cy="90" r="2.5"/><circle cx="220" cy="40" r="1.8"/><circle cx="340" cy="150" r="2"/><circle cx="520" cy="60" r="2.4"/>
-      <circle cx="700" cy="120" r="1.6"/><circle cx="910" cy="50" r="2.2"/><circle cx="1080" cy="140" r="2"/><circle cx="1150" cy="330" r="1.8"/>
-      <circle cx="60" cy="420" r="2"/><circle cx="1130" cy="560" r="2.4"/><circle cx="140" cy="640" r="1.8"/><circle cx="1040" cy="660" r="1.6"/>
-    </g>
-    <g fill="#ffd166" opacity=".9">
-      <use href="#spark" transform="translate(150 250) scale(.8)"/><use href="#spark" transform="translate(1050 260) scale(1)"/>
-      <use href="#spark" transform="translate(600 30) scale(.6)"/><use href="#spark" transform="translate(40 200) scale(.5)" fill="#fff"/>
-    </g>
-  </svg>
   <div class="wrap hero-inner">
     <div class="hero-copy">
       <p class="eyebrow">Live shopping &amp; family fun</p>
-      <!-- Mouse Secrets wordmark, matching Santa's Present Catch: coral-gold-sky gradient, dark red outline, candy-cane stripe, sparkles -->
-      <svg class="wordmark" viewBox="0 0 640 190" role="img" aria-labelledby="hero-title">
-        <title id="hero-title">Mouse Secrets</title>
-        <defs>
-          <linearGradient id="wm" x1="0" x2="1" y1="0" y2="0">
-            <stop offset="0" stop-color="#ff6b6b"/><stop offset=".5" stop-color="#ffd166"/><stop offset="1" stop-color="#6bd6ff"/>
-          </linearGradient>
-        </defs>
-        <text x="320" y="105" text-anchor="middle" font-family="Fredoka, 'Trebuchet MS', sans-serif" font-weight="700" font-size="92"
-              fill="url(#wm)" stroke="#7a0019" stroke-width="12" stroke-linejoin="round" paint-order="stroke fill">Mouse Secrets</text>
-        <line x1="120" y1="140" x2="520" y2="140" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
-        <line x1="120" y1="140" x2="520" y2="140" stroke="#e63946" stroke-width="12" stroke-linecap="butt" stroke-dasharray="20 20"/>
-        <g>
-          <use href="#spark" transform="translate(62 62)" fill="#fff"/>
-          <use href="#spark" transform="translate(580 54) scale(.9)" fill="#ffd166"/>
-          <use href="#spark" transform="translate(540 20) scale(.6)" fill="#fff"/>
-          <use href="#spark" transform="translate(100 160) scale(.55)" fill="#ffd166"/>
-        </g>
-      </svg>
+      <!-- Modernized Mouse Secrets logo: palm-tree mark in a split pink/blue ring, with a crisp two-color wordmark -->
+      <svg class="logo-stack" viewBox="0 0 600 410" role="img" aria-labelledby="hero-title"><title id="hero-title">Mouse Secrets</title><use href="#ms-mark" transform="translate(150 0) scale(1.5)"/><g transform="translate(50 392) scale(0.5897)"><path d="M6.3 0V-70.9H19.2L46.4 -29.8H40.3L67.4 -70.9H80.3V0H62.6V-41.2L65.4 -40.5L49.1 -16H37.5L21.3 -40.5L24.1 -41.2V0Z M130.4 1.3Q122.2 1.3 115.3 -1.5Q108.4 -4.3 103.2 -9.3Q98.1 -14.3 95.2 -21Q92.3 -27.8 92.3 -35.6Q92.3 -43.4 95.2 -50.1Q98 -56.7 103.1 -61.7Q108.2 -66.7 115.1 -69.5Q122 -72.2 130.2 -72.2Q138.4 -72.2 145.2 -69.5Q152.2 -66.7 157.3 -61.7Q162.4 -56.7 165.2 -50Q168.1 -43.3 168.1 -35.5Q168.1 -27.7 165.2 -21Q162.4 -14.2 157.3 -9.2Q152.2 -4.2 145.3 -1.5Q138.5 1.3 130.4 1.3ZM130.2 -14.7Q136.2 -14.7 140.6 -17.2Q145 -19.9 147.4 -24.6Q149.8 -29.3 149.8 -35.6Q149.8 -40.2 148.4 -44Q147.1 -47.8 144.5 -50.6Q141.9 -53.3 138.2 -54.8Q134.7 -56.2 130.2 -56.2Q124.2 -56.2 119.8 -53.7Q115.4 -51.2 113 -46.5Q110.6 -41.8 110.6 -35.6Q110.6 -30.8 112 -26.9Q113.3 -23.1 115.9 -20.3Q118.5 -17.6 122.1 -16.1Q125.7 -14.7 130.2 -14.7Z M209.3 1.2Q200.3 1.2 193.4 -2.6Q186.6 -6.4 182.8 -13.1Q179 -19.8 179 -28.3V-70.9H196.8V-27Q196.8 -23.2 198.5 -20.4Q200.1 -17.7 203 -16.2Q205.8 -14.8 209.3 -14.8Q212.9 -14.8 215.6 -16.2Q218.3 -17.7 219.9 -20.4Q221.5 -23.1 221.5 -26.9V-70.9H239.5V-28.2Q239.5 -19.7 235.7 -13Q231.9 -6.4 225.1 -2.6Q218.4 1.2 209.3 1.2Z M276.1 1.2Q267.2 1.2 260.6 -1.6Q254.1 -4.3 248.7 -10.1L260 -21.5Q263.7 -17.6 267.9 -15.6Q272.1 -13.5 277.4 -13.5Q281.9 -13.5 284.3 -15.1Q286.8 -16.6 286.8 -19.3Q286.8 -21.8 285 -23.5Q283.2 -25.1 280.2 -26.3Q277.2 -27.6 273.7 -28.7Q270.2 -29.9 266.6 -31.6Q263.1 -33.2 260.2 -35.6Q257.2 -38 255.4 -41.6Q253.6 -45.2 253.6 -50.5Q253.6 -57.2 256.9 -62.1Q260.1 -66.9 265.9 -69.5Q271.7 -72 279.4 -72Q287.1 -72 293.6 -69.5Q300.1 -66.9 304.3 -62.3L292.9 -51Q289.7 -54.2 286.4 -55.8Q283.1 -57.4 279.2 -57.4Q275.5 -57.4 273.4 -56.1Q271.3 -54.8 271.3 -52.4Q271.3 -50 273.1 -48.5Q274.9 -47 277.8 -45.8Q280.8 -44.7 284.3 -43.5Q287.9 -42.3 291.4 -40.7Q294.9 -39.1 297.9 -36.6Q300.8 -34.1 302.6 -30.3Q304.4 -26.5 304.4 -21.1Q304.4 -10.5 296.9 -4.7Q289.5 1.2 276.1 1.2Z M316.5 0V-70.9H334.4V0ZM330.7 0V-15.1H369.1V0ZM330.7 -28.8V-43.5H365.5V-28.8ZM330.7 -55.8V-70.9H368.5V-55.8Z" fill="#FF00AB"/><g transform="translate(384.9 0)"><path d="M28.5 1.2Q19.6 1.2 13 -1.6Q6.5 -4.3 1.1 -10.1L12.4 -21.5Q16.1 -17.6 20.3 -15.6Q24.5 -13.5 29.8 -13.5Q34.3 -13.5 36.7 -15.1Q39.2 -16.6 39.2 -19.3Q39.2 -21.8 37.4 -23.5Q35.6 -25.1 32.6 -26.3Q29.7 -27.6 26.1 -28.7Q22.6 -29.9 19 -31.6Q15.5 -33.2 12.6 -35.6Q9.6 -38 7.8 -41.6Q6 -45.2 6 -50.5Q6 -57.2 9.3 -62.1Q12.5 -66.9 18.3 -69.5Q24.1 -72 31.8 -72Q39.5 -72 46 -69.5Q52.5 -66.9 56.7 -62.3L45.3 -51Q42.1 -54.2 38.8 -55.8Q35.5 -57.4 31.6 -57.4Q27.9 -57.4 25.8 -56.1Q23.7 -54.8 23.7 -52.4Q23.7 -50 25.5 -48.5Q27.3 -47 30.2 -45.8Q33.2 -44.7 36.7 -43.5Q40.3 -42.3 43.8 -40.7Q47.3 -39.1 50.2 -36.6Q53.2 -34.1 55 -30.3Q56.8 -26.5 56.8 -21.1Q56.8 -10.5 49.3 -4.7Q41.9 1.2 28.5 1.2Z M68.9 0V-70.9H86.8V0ZM83.1 0V-15.1H121.5V0ZM83.1 -28.8V-43.5H117.9V-28.8ZM83.1 -55.8V-70.9H120.9V-55.8Z M169 1.2Q160.9 1.2 154 -1.6Q147.1 -4.4 141.9 -9.3Q136.8 -14.3 133.9 -21Q131.1 -27.7 131.1 -35.5Q131.1 -43.4 133.9 -50.1Q136.8 -56.7 141.9 -61.6Q147.1 -66.5 153.9 -69.3Q160.8 -72 168.8 -72Q177.2 -72 183.9 -69.4Q190.6 -66.8 195.7 -62.1L183.7 -50.1Q181.2 -52.9 177.4 -54.5Q173.8 -56.1 168.8 -56.1Q164.5 -56.1 160.9 -54.7Q157.4 -53.2 154.8 -50.5Q152.2 -47.8 150.7 -44Q149.3 -40.2 149.3 -35.5Q149.3 -30.8 150.7 -27Q152.2 -23.2 154.8 -20.4Q157.4 -17.7 160.9 -16.3Q164.5 -14.8 168.8 -14.8Q173.8 -14.8 177.6 -16.3Q181.4 -17.9 184.1 -20.8L196.1 -8.8Q190.9 -4.1 184.3 -1.5Q177.8 1.2 169 1.2Z M220.9 -28.7V-41.5H234.4Q238.8 -41.5 241.2 -43.6Q243.6 -45.8 243.6 -49.5Q243.6 -53.1 241.2 -55.4Q238.9 -57.6 234.5 -57.6H220.9V-70.9H237Q244.2 -70.9 249.6 -68.2Q255.1 -65.5 258.2 -60.8Q261.3 -56.1 261.3 -49.8Q261.3 -43.5 258.1 -38.8Q255 -34 249.4 -31.4Q243.8 -28.7 236.2 -28.7ZM206.8 0V-70.9H224.7V0ZM245.2 0 224.6 -30.4 240.7 -34.3 265.9 0Z M276.1 0V-70.9H294V0ZM290.2 0V-15.1H328.7V0ZM290.2 -28.8V-43.5H325.1V-28.8ZM290.2 -55.8V-70.9H328.1V-55.8Z M359 0V-70.4H376.9V0ZM337.3 -55.5V-70.9H398.6V-55.5Z M431.8 1.2Q422.9 1.2 416.4 -1.6Q409.9 -4.3 404.5 -10.1L415.8 -21.5Q419.5 -17.6 423.7 -15.6Q427.9 -13.5 433.1 -13.5Q437.7 -13.5 440.1 -15.1Q442.5 -16.6 442.5 -19.3Q442.5 -21.8 440.8 -23.5Q438.9 -25.1 436 -26.3Q433 -27.6 429.5 -28.7Q425.9 -29.9 422.4 -31.6Q418.9 -33.2 416 -35.6Q413 -38 411.2 -41.6Q409.4 -45.2 409.4 -50.5Q409.4 -57.2 412.7 -62.1Q415.9 -66.9 421.7 -69.5Q427.5 -72 435.2 -72Q442.9 -72 449.4 -69.5Q455.9 -66.9 460.1 -62.3L448.7 -51Q445.5 -54.2 442.2 -55.8Q438.9 -57.4 434.9 -57.4Q431.3 -57.4 429.2 -56.1Q427.1 -54.8 427.1 -52.4Q427.1 -50 428.9 -48.5Q430.7 -47 433.6 -45.8Q436.6 -44.7 440.1 -43.5Q443.7 -42.3 447.2 -40.7Q450.7 -39.1 453.6 -36.6Q456.6 -34.1 458.4 -30.3Q460.2 -26.5 460.2 -21.1Q460.2 -10.5 452.7 -4.7Q445.2 1.2 431.8 1.2Z" fill="#00ABFF"/></g></g></svg>
       <p class="tagline">Live shopping in and around Disney World, with family fun for everyone.</p>
 
       <div class="hero-ctas">
@@ -283,59 +273,55 @@
     </div>
 
     <!-- Original illustration: a pile of Mouse Secrets gift boxes with name tags and the MS seal -->
-    <svg class="gift-pile" viewBox="0 0 440 400" role="img" aria-label="A pile of colorful Mouse Secrets gift boxes tagged Mug, Ears, Plush, Tee, Pin, Bag and Cup, with a gold MS seal">
-      <ellipse cx="220" cy="372" rx="190" ry="18" fill="#000" opacity=".25"/>
-      <!-- bottom row -->
+    <svg class="gift-pile" viewBox="0 0 440 400" role="img" aria-label="A pile of colorful Mouse Secrets gift boxes tagged Mug, Ears, Plush, Tee, Pin, Bag and Cup, with a cyan MS seal">
+      <ellipse cx="220" cy="372" rx="190" ry="18" fill="#000" opacity=".28"/>
       <g transform="translate(95 300)">
-        <use href="#gift" style="--c:#2a9d8f" transform="scale(1.55)"/>
+        <use href="#gift" style="--c:#00ABFF" transform="scale(1.55)"/>
         <use href="#tag-label" transform="scale(1.55)"/>
-        <text x="0" y="31" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="17" fill="#1d3557">Mug</text>
+        <text x="0" y="31" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="17" fill="#072540">Mug</text>
       </g>
       <g transform="translate(220 312)">
-        <use href="#gift" style="--c:#e63946" transform="scale(1.7)"/>
+        <use href="#gift" style="--c:#FF00AB" transform="scale(1.7)"/>
         <use href="#tag-ms" transform="scale(1.7)"/>
-        <text x="0" y="33" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="20" fill="#9d0208">MS</text>
+        <text x="0" y="33" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="20" fill="#072540">MS</text>
       </g>
       <g transform="translate(348 300)">
-        <use href="#gift" style="--c:#9b5de5" transform="scale(1.55)"/>
+        <use href="#gift" style="--c:#7A2CFF" transform="scale(1.55)"/>
         <use href="#tag-label" transform="scale(1.55)"/>
-        <text x="0" y="31" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="17" fill="#1d3557">Ears</text>
+        <text x="0" y="31" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="17" fill="#072540">Ears</text>
       </g>
-      <!-- middle row -->
       <g transform="translate(150 178) rotate(-6)">
-        <use href="#gift" style="--c:#f4a261" transform="scale(1.45)"/>
+        <use href="#gift" style="--c:#FF5CC8" transform="scale(1.45)"/>
         <use href="#tag-label" transform="scale(1.45)"/>
-        <text x="0" y="30" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="16" fill="#1d3557">Plush</text>
+        <text x="0" y="30" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="16" fill="#072540">Plush</text>
       </g>
       <g transform="translate(292 172) rotate(6)">
-        <use href="#gift" style="--c:#f72585" transform="scale(1.45)"/>
+        <use href="#gift" style="--c:#0A8FE0" transform="scale(1.45)"/>
         <use href="#tag-label" transform="scale(1.45)"/>
-        <text x="0" y="30" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="16" fill="#1d3557">Tee</text>
+        <text x="0" y="30" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="16" fill="#072540">Tee</text>
       </g>
-      <!-- top -->
       <g transform="translate(222 62) rotate(-2)">
-        <use href="#gift" style="--c:#4cc9f0" transform="scale(1.35)"/>
+        <use href="#gift" style="--c:#04EDFB" transform="scale(1.35)"/>
         <use href="#tag-label" transform="scale(1.35)"/>
-        <text x="0" y="28" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="16" fill="#1d3557">Pin</text>
+        <text x="0" y="28" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="16" fill="#072540">Pin</text>
       </g>
-      <!-- small side gifts -->
       <g transform="translate(52 150) rotate(-12)">
-        <use href="#gift" style="--c:#ffd166" transform="scale(.95)"/>
+        <use href="#gift" style="--c:#FF00AB" transform="scale(.95)"/>
         <use href="#tag-label" transform="scale(.95)"/>
-        <text x="0" y="20" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="12" fill="#1d3557">Bag</text>
+        <text x="0" y="20" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="12" fill="#072540">Bag</text>
       </g>
       <g transform="translate(392 146) rotate(12)">
-        <use href="#gift" style="--c:#ff6b6b" transform="scale(.95)"/>
+        <use href="#gift" style="--c:#00ABFF" transform="scale(.95)"/>
         <use href="#tag-star" transform="scale(.95)"/>
       </g>
       <g transform="translate(36 262) rotate(8)">
-        <use href="#gift" style="--c:#6bd6ff" transform="scale(.8)"/>
+        <use href="#gift" style="--c:#04EDFB" transform="scale(.8)"/>
         <use href="#tag-label" transform="scale(.8)"/>
-        <text x="0" y="17" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="11" fill="#1d3557">Cup</text>
+        <text x="0" y="17" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="11" fill="#072540">Cup</text>
       </g>
-      <!-- sparkles -->
       <g fill="#fff"><use href="#spark" transform="translate(120 40) scale(1.1)"/><use href="#spark" transform="translate(330 50) scale(.8)"/></g>
-      <g fill="#ffd166"><use href="#spark" transform="translate(410 60)"/><use href="#spark" transform="translate(24 70) scale(.7)"/><use href="#spark" transform="translate(300 250) scale(.6)"/></g>
+      <g fill="#04EDFB"><use href="#spark" transform="translate(410 60)"/><use href="#spark" transform="translate(300 250) scale(.6)"/></g>
+      <g fill="#FF00AB"><use href="#spark" transform="translate(24 70) scale(.7)"/></g>
     </svg>
   </div>
 </section>
@@ -349,24 +335,13 @@
       <p class="lead">Mouse Secrets is a live-shopping and Disney-family YouTube channel with about 46,000 subscribers. We go live from shops in and around Disney World and shop along with you in real time, so you can see the newest finds as we walk the aisles.</p>
       <p>Around the live shopping, we share Disney-family content: park days, festivals, new merchandise and the fun of being big Disney fans together.</p>
       <ul class="facts">
-        <li><svg viewBox="-12 -12 24 24" aria-hidden="true"><use href="#spark" fill="#e63946"/></svg><span><strong>About 46,000 subscribers</strong> on our YouTube channel.</span></li>
-        <li><svg viewBox="-12 -12 24 24" aria-hidden="true"><use href="#spark" fill="#f4a261"/></svg><span><strong>Live shopping</strong> from shops in and around Disney World.</span></li>
-        <li><svg viewBox="-12 -12 24 24" aria-hidden="true"><use href="#spark" fill="#2a9d8f"/></svg><span><strong>Family-friendly</strong> Disney content made for fans of all ages.</span></li>
+        <li><svg viewBox="-12 -12 24 24" aria-hidden="true"><use href="#spark" fill="#FF00AB"/></svg><span><strong>About 46,000 subscribers</strong> on our YouTube channel.</span></li>
+        <li><svg viewBox="-12 -12 24 24" aria-hidden="true"><use href="#spark" fill="#00ABFF"/></svg><span><strong>Live shopping</strong> from shops in and around Disney World.</span></li>
+        <li><svg viewBox="-12 -12 24 24" aria-hidden="true"><use href="#spark" fill="#FF00AB"/></svg><span><strong>Family-friendly</strong> Disney content made for fans of all ages.</span></li>
       </ul>
     </div>
-    <!-- Original MS seal badge -->
-    <svg class="badge-art" viewBox="0 0 320 320" role="img" aria-label="A gold Mouse Secrets MS seal with a candy-cane striped ring and sparkles">
-      <circle cx="160" cy="160" r="140" fill="#7a0019"/>
-      <circle cx="160" cy="160" r="128" fill="#fff"/>
-      <circle cx="160" cy="160" r="128" fill="none" stroke="#e63946" stroke-width="22" stroke-dasharray="26 26" transform="rotate(-20 160 160)"/>
-      <circle cx="160" cy="160" r="112" fill="#7a0019"/>
-      <circle cx="160" cy="160" r="104" fill="#ffd166"/>
-      <circle cx="160" cy="160" r="92" fill="none" stroke="#f4a261" stroke-width="3" stroke-dasharray="4 7"/>
-      <text x="160" y="172" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="96" fill="#9d0208">MS</text>
-      <text x="160" y="214" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="600" font-size="26" fill="#7a0019">Mouse Secrets</text>
-      <g fill="#fff"><use href="#spark" transform="translate(44 70) scale(1.4)"/><use href="#spark" transform="translate(282 236) scale(1.2)"/></g>
-      <g fill="#ffd166" stroke="#7a0019" stroke-width="1.5"><use href="#spark" transform="translate(270 64) scale(1.6)"/><use href="#spark" transform="translate(50 250) scale(1.1)"/></g>
-    </svg>
+    <!-- The modernized Mouse Secrets icon -->
+    <svg class="badge-art" viewBox="0 0 512 512" role="img" aria-label="The Mouse Secrets palm-tree icon"><rect width="512" height="512" rx="112" fill="#072540"/><g transform="translate(66 66) scale(1.9)"><use href="#ms-mark"/></g></svg>
   </div>
 </section>
 
@@ -379,31 +354,31 @@
     </div>
     <div class="cards">
       <article class="card">
-        <svg class="icon" viewBox="-60 -60 120 120" role="img" aria-label="A red gift box with a Mug tag">
-          <use href="#gift" style="--c:#e63946" transform="translate(0 6) scale(1.5)"/>
+        <svg class="icon" viewBox="-60 -60 120 120" role="img" aria-label="A pink gift box with a Mug tag">
+          <use href="#gift" style="--c:#FF00AB" transform="translate(0 6) scale(1.5)"/>
           <use href="#tag-label" transform="translate(0 6) scale(1.5)"/>
-          <text x="0" y="30" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="15" fill="#1d3557">Mug</text>
-          <use href="#spark" transform="translate(42 -40) scale(.8)" fill="#ffd166"/>
+          <text x="0" y="30" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="15" fill="#072540">Mug</text>
+          <use href="#spark" transform="translate(42 -40) scale(.8)" fill="#00ABFF"/>
         </svg>
         <h3>Live Shopping Hauls</h3>
         <p>Join our live streams and shop along with us in real time. See something you love? Comment during the live and we'll help you grab it.</p>
       </article>
-      <article class="card teal">
-        <svg class="icon" viewBox="-60 -60 120 120" role="img" aria-label="A teal gift box with a Pin tag and a map-pin shape">
-          <use href="#gift" style="--c:#2a9d8f" transform="translate(0 10) scale(1.4)"/>
+      <article class="card b">
+        <svg class="icon" viewBox="-60 -60 120 120" role="img" aria-label="A blue gift box with a Pin tag">
+          <use href="#gift" style="--c:#00ABFF" transform="translate(0 10) scale(1.4)"/>
           <use href="#tag-label" transform="translate(0 10) scale(1.4)"/>
-          <text x="0" y="32" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="15" fill="#1d3557">Pin</text>
-          <use href="#spark" transform="translate(-44 -34) scale(.7)" fill="#ffd166"/>
+          <text x="0" y="32" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="15" fill="#072540">Pin</text>
+          <use href="#spark" transform="translate(-44 -34) scale(.7)" fill="#FF00AB"/>
         </svg>
         <h3>Disney World Tips</h3>
         <p>Helpful tips and hidden details from in and around Disney World, from new merchandise to festivals and park fun.</p>
       </article>
-      <article class="card purple">
-        <svg class="icon" viewBox="-60 -60 120 120" role="img" aria-label="A purple gift box with a Plush tag">
-          <use href="#gift" style="--c:#9b5de5" transform="translate(0 6) scale(1.5)"/>
+      <article class="card s">
+        <svg class="icon" viewBox="-60 -60 120 120" role="img" aria-label="A violet gift box with a Plush tag">
+          <use href="#gift" style="--c:#7A2CFF" transform="translate(0 6) scale(1.5)"/>
           <use href="#tag-label" transform="translate(0 6) scale(1.5)"/>
-          <text x="0" y="30" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="15" fill="#1d3557">Plush</text>
-          <use href="#spark" transform="translate(44 -38) scale(.8)" fill="#ffd166"/>
+          <text x="0" y="30" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="15" fill="#072540">Plush</text>
+          <use href="#spark" transform="translate(44 -38) scale(.8)" fill="#FF00AB"/>
         </svg>
         <h3>Family Content</h3>
         <p>Fun, family-friendly videos and lives for Disney fans of every age, plus a Christmas game the whole family can play.</p>
@@ -422,12 +397,12 @@
     <div class="feature-grid">
       <a class="feature" href="https://www.youtube.com/@MouseSecrets" target="_blank" rel="noopener">
         <div class="thumb thumb-yt">
-          <svg viewBox="0 0 360 190" role="img" aria-label="YouTube play button with sparkles on a night-sky background">
-            <g fill="#fff" opacity=".7"><circle cx="40" cy="40" r="2"/><circle cx="320" cy="150" r="2"/><circle cx="300" cy="30" r="2.5"/><circle cx="60" cy="160" r="2"/></g>
-            <rect x="125" y="55" width="110" height="80" rx="22" fill="#e63946"/>
+          <svg viewBox="0 0 360 190" role="img" aria-label="YouTube play button with sparkles on a navy background">
+            <g fill="#fff" opacity=".6"><circle cx="40" cy="40" r="2"/><circle cx="320" cy="150" r="2"/><circle cx="300" cy="30" r="2.5"/><circle cx="60" cy="160" r="2"/></g>
+            <rect x="125" y="55" width="110" height="80" rx="22" fill="#FF00AB"/>
             <path d="M168 76 L168 114 L202 95 Z" fill="#fff"/>
-            <g fill="#ffd166"><use href="#spark" transform="translate(262 58)"/><use href="#spark" transform="translate(96 132) scale(.8)"/></g>
-            <use href="#spark" transform="translate(100 52) scale(.7)" fill="#fff"/>
+            <g fill="#04EDFB"><use href="#spark" transform="translate(262 58)"/><use href="#spark" transform="translate(96 132) scale(.8)"/></g>
+            <use href="#spark" transform="translate(100 52) scale(.7)" fill="#00ABFF"/>
           </svg>
         </div>
         <div class="body">
@@ -439,24 +414,24 @@
 
       <a class="feature" href="https://stevea8949-coder.github.io/santas-present-catch/" target="_blank" rel="noopener">
         <div class="thumb thumb-game">
-          <svg viewBox="0 0 360 190" role="img" aria-label="Santa's Present Catch: gift boxes falling toward a red sleigh in the snow">
+          <svg viewBox="0 0 360 190" role="img" aria-label="Santa's Present Catch: gift boxes falling toward a sleigh in the snow">
             <g fill="#fff" opacity=".8"><circle cx="30" cy="30" r="2.5"/><circle cx="90" cy="70" r="2"/><circle cx="330" cy="40" r="2.5"/><circle cx="280" cy="90" r="2"/><circle cx="200" cy="20" r="2"/><circle cx="150" cy="110" r="2"/></g>
-            <g transform="translate(110 55) rotate(-10)"><use href="#gift" style="--c:#e63946" transform="scale(.9)"/><use href="#tag-ms" transform="scale(.9)"/><text x="0" y="17" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="11" fill="#9d0208">MS</text></g>
-            <g transform="translate(250 45) rotate(12)"><use href="#gift" style="--c:#f4a261" transform="scale(.8)"/><use href="#tag-label" transform="scale(.8)"/><text x="0" y="16" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="10" fill="#1d3557">Tee</text></g>
-            <g transform="translate(185 25)"><use href="#gift" style="--c:#2a9d8f" transform="scale(.6)"/><use href="#tag-star" transform="scale(.6)"/></g>
+            <g transform="translate(110 55) rotate(-10)"><use href="#gift" style="--c:#FF00AB" transform="scale(.9)"/><use href="#tag-ms" transform="scale(.9)"/><text x="0" y="17" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="11" fill="#072540">MS</text></g>
+            <g transform="translate(250 45) rotate(12)"><use href="#gift" style="--c:#00ABFF" transform="scale(.8)"/><use href="#tag-label" transform="scale(.8)"/><text x="0" y="16" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="10" fill="#072540">Tee</text></g>
+            <g transform="translate(185 25)"><use href="#gift" style="--c:#04EDFB" transform="scale(.6)"/><use href="#tag-star" transform="scale(.6)"/></g>
             <!-- sleigh -->
             <g transform="translate(180 150)">
-              <path d="M-50 -14 Q-56 18 -30 18 L40 18 Q56 18 54 -6 L50 -14 Z" fill="#c1121f"/>
-              <path d="M-62 26 Q0 34 66 24" stroke="#ffd166" stroke-width="5" fill="none" stroke-linecap="round"/>
-              <path d="M-40 18 L-40 27 M40 18 L40 27" stroke="#ffd166" stroke-width="4"/>
-              <circle cx="10" cy="-30" r="15" fill="#e63946"/>
+              <path d="M-50 -14 Q-56 18 -30 18 L40 18 Q56 18 54 -6 L50 -14 Z" fill="#B0007A"/>
+              <path d="M-62 26 Q0 34 66 24" stroke="#04EDFB" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <path d="M-40 18 L-40 27 M40 18 L40 27" stroke="#04EDFB" stroke-width="4"/>
+              <circle cx="10" cy="-30" r="15" fill="#FF00AB"/>
               <circle cx="10" cy="-50" r="11" fill="#ffd6b8"/>
               <path d="M-1 -47 A11 11 0 0 0 21 -47 L18 -34 L2 -34 Z" fill="#fff"/>
-              <path d="M-3 -55 L23 -55 L10 -78 Z" fill="#e63946"/>
+              <path d="M-3 -55 L23 -55 L10 -78 Z" fill="#FF00AB"/>
               <rect x="-5" y="-58" width="30" height="5" fill="#fff"/>
               <circle cx="10" cy="-79" r="4" fill="#fff"/>
             </g>
-            <ellipse cx="180" cy="190" rx="200" ry="18" fill="#f1f6ff"/>
+            <ellipse cx="180" cy="190" rx="200" ry="18" fill="#EAF6FF"/>
           </svg>
         </div>
         <div class="body">
@@ -469,9 +444,9 @@
       <a class="feature" href="https://mousesecrets.com/" target="_blank" rel="noopener">
         <div class="thumb thumb-shop">
           <svg viewBox="0 0 360 190" role="img" aria-label="Mouse Secrets gift boxes tagged Bag, Cup and Ears">
-            <g transform="translate(110 110)"><use href="#gift" style="--c:#e63946" transform="scale(1.25)"/><use href="#tag-label" transform="scale(1.25)"/><text x="0" y="25" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="14" fill="#1d3557">Bag</text></g>
-            <g transform="translate(200 118)"><use href="#gift" style="--c:#2a9d8f" transform="scale(1.15)"/><use href="#tag-label" transform="scale(1.15)"/><text x="0" y="23" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="13" fill="#1d3557">Cup</text></g>
-            <g transform="translate(270 104) rotate(8)"><use href="#gift" style="--c:#9b5de5" transform="scale(1)"/><use href="#tag-label" transform="scale(1)"/><text x="0" y="20" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="12" fill="#1d3557">Ears</text></g>
+            <g transform="translate(110 110)"><use href="#gift" style="--c:#072540" transform="scale(1.25)"/><use href="#tag-label" transform="scale(1.25)"/><text x="0" y="25" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="14" fill="#072540">Bag</text></g>
+            <g transform="translate(200 118)"><use href="#gift" style="--c:#04EDFB" transform="scale(1.15)"/><use href="#tag-label" transform="scale(1.15)"/><text x="0" y="23" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="13" fill="#072540">Cup</text></g>
+            <g transform="translate(270 104) rotate(8)"><use href="#gift" style="--c:#fff" transform="scale(1)"/><use href="#tag-label" transform="scale(1)"/><text x="0" y="20" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="700" font-size="12" fill="#072540">Ears</text></g>
             <g fill="#fff"><use href="#spark" transform="translate(60 40)"/><use href="#spark" transform="translate(310 40) scale(.8)"/></g>
           </svg>
         </div>
@@ -489,16 +464,16 @@
 <section class="involved" id="involved" aria-labelledby="involved-title">
   <div class="wrap">
     <div class="section-head">
-      <p class="kicker" style="color:var(--sky)">Join the fun</p>
+      <p class="kicker">Join the fun</p>
       <h2 id="involved-title">Get involved</h2>
       <p class="lead">Want to shop with us or hunting for something special? Pick the form that fits you.</p>
     </div>
     <div class="involved-grid">
       <div class="involved-card">
-        <svg class="icon" viewBox="-60 -60 120 120" role="img" aria-label="A gold gift box with the MS seal">
-          <use href="#gift" style="--c:#f4a261" transform="translate(0 4) scale(1.45)"/>
+        <svg class="icon" viewBox="-60 -60 120 120" role="img" aria-label="A blue gift box with the MS seal">
+          <use href="#gift" style="--c:#00ABFF" transform="translate(0 4) scale(1.45)"/>
           <use href="#tag-ms" transform="translate(0 4) scale(1.45)"/>
-          <text x="0" y="27" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="17" fill="#9d0208">MS</text>
+          <text x="0" y="27" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="17" fill="#072540">MS</text>
           <use href="#spark" transform="translate(44 -40) scale(.8)" fill="#fff"/>
         </svg>
         <h3>New to Mouse Secrets?</h3>
@@ -508,9 +483,9 @@
       </div>
       <div class="involved-card">
         <svg class="icon" viewBox="-60 -60 120 120" role="img" aria-label="A pink gift box with a star tag">
-          <use href="#gift" style="--c:#f72585" transform="translate(0 4) scale(1.45)"/>
+          <use href="#gift" style="--c:#FF00AB" transform="translate(0 4) scale(1.45)"/>
           <use href="#tag-star" transform="translate(0 4) scale(1.45)"/>
-          <use href="#spark" transform="translate(-44 -40) scale(.8)" fill="#ffd166"/>
+          <use href="#spark" transform="translate(-44 -40) scale(.8)" fill="#04EDFB"/>
         </svg>
         <h3>Looking for something special?</h3>
         <p>Tell us what merchandise you're hoping to find, and we'll keep an eye out for it on our shopping trips.</p>
@@ -525,20 +500,20 @@
 <!-- ===================== Footer ===================== -->
 <footer class="site-footer">
   <div class="wrap">
-    <span class="foot-brand">Mouse Secrets</span>
+    <svg class="foot-logo" viewBox="0 0 1148 200" role="img" aria-label="Mouse Secrets"><title>Mouse Secrets</title><use href="#ms-mark" transform="translate(0 0) scale(1)"/><g transform="translate(215 125) scale(1.1000)"><path d="M6.3 0V-70.9H19.2L46.4 -29.8H40.3L67.4 -70.9H80.3V0H62.6V-41.2L65.4 -40.5L49.1 -16H37.5L21.3 -40.5L24.1 -41.2V0Z M130.4 1.3Q122.2 1.3 115.3 -1.5Q108.4 -4.3 103.2 -9.3Q98.1 -14.3 95.2 -21Q92.3 -27.8 92.3 -35.6Q92.3 -43.4 95.2 -50.1Q98 -56.7 103.1 -61.7Q108.2 -66.7 115.1 -69.5Q122 -72.2 130.2 -72.2Q138.4 -72.2 145.2 -69.5Q152.2 -66.7 157.3 -61.7Q162.4 -56.7 165.2 -50Q168.1 -43.3 168.1 -35.5Q168.1 -27.7 165.2 -21Q162.4 -14.2 157.3 -9.2Q152.2 -4.2 145.3 -1.5Q138.5 1.3 130.4 1.3ZM130.2 -14.7Q136.2 -14.7 140.6 -17.2Q145 -19.9 147.4 -24.6Q149.8 -29.3 149.8 -35.6Q149.8 -40.2 148.4 -44Q147.1 -47.8 144.5 -50.6Q141.9 -53.3 138.2 -54.8Q134.7 -56.2 130.2 -56.2Q124.2 -56.2 119.8 -53.7Q115.4 -51.2 113 -46.5Q110.6 -41.8 110.6 -35.6Q110.6 -30.8 112 -26.9Q113.3 -23.1 115.9 -20.3Q118.5 -17.6 122.1 -16.1Q125.7 -14.7 130.2 -14.7Z M209.3 1.2Q200.3 1.2 193.4 -2.6Q186.6 -6.4 182.8 -13.1Q179 -19.8 179 -28.3V-70.9H196.8V-27Q196.8 -23.2 198.5 -20.4Q200.1 -17.7 203 -16.2Q205.8 -14.8 209.3 -14.8Q212.9 -14.8 215.6 -16.2Q218.3 -17.7 219.9 -20.4Q221.5 -23.1 221.5 -26.9V-70.9H239.5V-28.2Q239.5 -19.7 235.7 -13Q231.9 -6.4 225.1 -2.6Q218.4 1.2 209.3 1.2Z M276.1 1.2Q267.2 1.2 260.6 -1.6Q254.1 -4.3 248.7 -10.1L260 -21.5Q263.7 -17.6 267.9 -15.6Q272.1 -13.5 277.4 -13.5Q281.9 -13.5 284.3 -15.1Q286.8 -16.6 286.8 -19.3Q286.8 -21.8 285 -23.5Q283.2 -25.1 280.2 -26.3Q277.2 -27.6 273.7 -28.7Q270.2 -29.9 266.6 -31.6Q263.1 -33.2 260.2 -35.6Q257.2 -38 255.4 -41.6Q253.6 -45.2 253.6 -50.5Q253.6 -57.2 256.9 -62.1Q260.1 -66.9 265.9 -69.5Q271.7 -72 279.4 -72Q287.1 -72 293.6 -69.5Q300.1 -66.9 304.3 -62.3L292.9 -51Q289.7 -54.2 286.4 -55.8Q283.1 -57.4 279.2 -57.4Q275.5 -57.4 273.4 -56.1Q271.3 -54.8 271.3 -52.4Q271.3 -50 273.1 -48.5Q274.9 -47 277.8 -45.8Q280.8 -44.7 284.3 -43.5Q287.9 -42.3 291.4 -40.7Q294.9 -39.1 297.9 -36.6Q300.8 -34.1 302.6 -30.3Q304.4 -26.5 304.4 -21.1Q304.4 -10.5 296.9 -4.7Q289.5 1.2 276.1 1.2Z M316.5 0V-70.9H334.4V0ZM330.7 0V-15.1H369.1V0ZM330.7 -28.8V-43.5H365.5V-28.8ZM330.7 -55.8V-70.9H368.5V-55.8Z" fill="#FF00AB"/><g transform="translate(384.9 0)"><path d="M28.5 1.2Q19.6 1.2 13 -1.6Q6.5 -4.3 1.1 -10.1L12.4 -21.5Q16.1 -17.6 20.3 -15.6Q24.5 -13.5 29.8 -13.5Q34.3 -13.5 36.7 -15.1Q39.2 -16.6 39.2 -19.3Q39.2 -21.8 37.4 -23.5Q35.6 -25.1 32.6 -26.3Q29.7 -27.6 26.1 -28.7Q22.6 -29.9 19 -31.6Q15.5 -33.2 12.6 -35.6Q9.6 -38 7.8 -41.6Q6 -45.2 6 -50.5Q6 -57.2 9.3 -62.1Q12.5 -66.9 18.3 -69.5Q24.1 -72 31.8 -72Q39.5 -72 46 -69.5Q52.5 -66.9 56.7 -62.3L45.3 -51Q42.1 -54.2 38.8 -55.8Q35.5 -57.4 31.6 -57.4Q27.9 -57.4 25.8 -56.1Q23.7 -54.8 23.7 -52.4Q23.7 -50 25.5 -48.5Q27.3 -47 30.2 -45.8Q33.2 -44.7 36.7 -43.5Q40.3 -42.3 43.8 -40.7Q47.3 -39.1 50.2 -36.6Q53.2 -34.1 55 -30.3Q56.8 -26.5 56.8 -21.1Q56.8 -10.5 49.3 -4.7Q41.9 1.2 28.5 1.2Z M68.9 0V-70.9H86.8V0ZM83.1 0V-15.1H121.5V0ZM83.1 -28.8V-43.5H117.9V-28.8ZM83.1 -55.8V-70.9H120.9V-55.8Z M169 1.2Q160.9 1.2 154 -1.6Q147.1 -4.4 141.9 -9.3Q136.8 -14.3 133.9 -21Q131.1 -27.7 131.1 -35.5Q131.1 -43.4 133.9 -50.1Q136.8 -56.7 141.9 -61.6Q147.1 -66.5 153.9 -69.3Q160.8 -72 168.8 -72Q177.2 -72 183.9 -69.4Q190.6 -66.8 195.7 -62.1L183.7 -50.1Q181.2 -52.9 177.4 -54.5Q173.8 -56.1 168.8 -56.1Q164.5 -56.1 160.9 -54.7Q157.4 -53.2 154.8 -50.5Q152.2 -47.8 150.7 -44Q149.3 -40.2 149.3 -35.5Q149.3 -30.8 150.7 -27Q152.2 -23.2 154.8 -20.4Q157.4 -17.7 160.9 -16.3Q164.5 -14.8 168.8 -14.8Q173.8 -14.8 177.6 -16.3Q181.4 -17.9 184.1 -20.8L196.1 -8.8Q190.9 -4.1 184.3 -1.5Q177.8 1.2 169 1.2Z M220.9 -28.7V-41.5H234.4Q238.8 -41.5 241.2 -43.6Q243.6 -45.8 243.6 -49.5Q243.6 -53.1 241.2 -55.4Q238.9 -57.6 234.5 -57.6H220.9V-70.9H237Q244.2 -70.9 249.6 -68.2Q255.1 -65.5 258.2 -60.8Q261.3 -56.1 261.3 -49.8Q261.3 -43.5 258.1 -38.8Q255 -34 249.4 -31.4Q243.8 -28.7 236.2 -28.7ZM206.8 0V-70.9H224.7V0ZM245.2 0 224.6 -30.4 240.7 -34.3 265.9 0Z M276.1 0V-70.9H294V0ZM290.2 0V-15.1H328.7V0ZM290.2 -28.8V-43.5H325.1V-28.8ZM290.2 -55.8V-70.9H328.1V-55.8Z M359 0V-70.4H376.9V0ZM337.3 -55.5V-70.9H398.6V-55.5Z M431.8 1.2Q422.9 1.2 416.4 -1.6Q409.9 -4.3 404.5 -10.1L415.8 -21.5Q419.5 -17.6 423.7 -15.6Q427.9 -13.5 433.1 -13.5Q437.7 -13.5 440.1 -15.1Q442.5 -16.6 442.5 -19.3Q442.5 -21.8 440.8 -23.5Q438.9 -25.1 436 -26.3Q433 -27.6 429.5 -28.7Q425.9 -29.9 422.4 -31.6Q418.9 -33.2 416 -35.6Q413 -38 411.2 -41.6Q409.4 -45.2 409.4 -50.5Q409.4 -57.2 412.7 -62.1Q415.9 -66.9 421.7 -69.5Q427.5 -72 435.2 -72Q442.9 -72 449.4 -69.5Q455.9 -66.9 460.1 -62.3L448.7 -51Q445.5 -54.2 442.2 -55.8Q438.9 -57.4 434.9 -57.4Q431.3 -57.4 429.2 -56.1Q427.1 -54.8 427.1 -52.4Q427.1 -50 428.9 -48.5Q430.7 -47 433.6 -45.8Q436.6 -44.7 440.1 -43.5Q443.7 -42.3 447.2 -40.7Q450.7 -39.1 453.6 -36.6Q456.6 -34.1 458.4 -30.3Q460.2 -26.5 460.2 -21.1Q460.2 -10.5 452.7 -4.7Q445.2 1.2 431.8 1.2Z" fill="#00ABFF"/></g></g></svg>
     <ul class="socials">
       <li><a href="https://www.youtube.com/@MouseSecrets" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="#e63946"/><path d="M10 9l5 3-5 3z" fill="#fff"/></svg>YouTube</a></li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="#FF00AB"/><path d="M10 9l5 3-5 3z" fill="#fff"/></svg>YouTube</a></li>
       <li><a href="https://www.instagram.com/mouse.secrets/" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#ffd166" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#ffd166" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="#ffd166"/></svg>Instagram</a></li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#04EDFB" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#04EDFB" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="#04EDFB"/></svg>Instagram</a></li>
       <li><a href="https://www.facebook.com/groups/mousesecretsshopping" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#4cc9f0"/><path d="M13.3 20v-6.5h2.2l.3-2.6h-2.5V9.2c0-.8.2-1.3 1.3-1.3h1.3V5.6c-.2 0-1-.1-1.9-.1-1.9 0-3.2 1.2-3.2 3.3v1.9H8.6v2.6h2.2V20z" fill="#0b1d3a"/></svg>Facebook Group</a></li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#00ABFF"/><path d="M13.3 20v-6.5h2.2l.3-2.6h-2.5V9.2c0-.8.2-1.3 1.3-1.3h1.3V5.6c-.2 0-1-.1-1.9-.1-1.9 0-3.2 1.2-3.2 3.3v1.9H8.6v2.6h2.2V20z" fill="#031428"/></svg>Facebook Group</a></li>
       <li><a href="https://x.com/Mousesecrets407" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4.2l4 5.4L16.8 4H20l-6.2 7.2L20.3 20h-4.2l-4.4-5.9L6.6 20H3.4l6.6-7.7z" fill="#fff"/></svg>X (Twitter)</a></li>
       <li><a href="https://mousesecrets.com/" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6z" fill="none" stroke="#ffd166" stroke-width="2" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="#ffd166" stroke-width="2"/></svg>Store</a></li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6z" fill="none" stroke="#04EDFB" stroke-width="2" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="#04EDFB" stroke-width="2"/></svg>Store</a></li>
       <li><a href="https://www.patreon.com/mousesecrets" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="14.5" cy="9.5" r="6" fill="#ff6b6b"/><rect x="4" y="3.5" width="3.2" height="17" fill="#fff"/></svg>Patreon</a></li>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="14.5" cy="9.5" r="6" fill="#FF00AB"/><rect x="4" y="3.5" width="3.2" height="17" fill="#fff"/></svg>Patreon</a></li>
     </ul>
     <p class="fine">&copy; 2026 Mouse Secrets. All rights reserved.</p>
     <p class="fine">Mouse Secrets is an independent fan channel and is not affiliated with, endorsed by, or sponsored by Disney.</p>
